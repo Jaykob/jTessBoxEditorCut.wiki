@@ -1,4 +1,4 @@
-Fork of jTessBoxEditor adding a feature to save separate cropped images of recognized characters from training.
+Fork of jTessBoxEditor ([http://vietocr.sourceforge.net/training.html](http://vietocr.sourceforge.net/training.html)) adding a feature to save separate cropped images of recognized characters from training.
 In the Box Editor tab, clicking on Cut Images will save your characters in separate images. This can be useful for training neural networks, boosting, etc.
 
 Currently only confirmed to run in IntelliJ on macOS.
